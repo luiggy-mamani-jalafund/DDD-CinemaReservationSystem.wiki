@@ -22,10 +22,7 @@
 ---
 
 ## Database & App Setup
-### 1. PostgreSQL:
-   - **Robust**: well-suited for handling structured data like movies, users, schedules, and bookings.
-   - **Advanced Querying**: Supports complex operations and advanced queries.
-   - **Reliability and Consistency**
+### 1. Cassandra
 
 ### 2. Docker:
    - **Consistency Across Environments**: **Docker** ensures that your application runs consistently.
