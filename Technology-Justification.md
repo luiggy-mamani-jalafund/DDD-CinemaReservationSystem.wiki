@@ -22,7 +22,9 @@
 ---
 
 ## Database & App Setup
-### 1. Cassandra
+### 1. MongoDb
+- **JSON-Like Data Format**: MongoDB stores data in a BSON format, which closely resembles JSON. This aligns perfectly with the structure of our models and APIs, as they work naturally with JSON data. This minimizes the need for data transformation and makes integration with frontend and backend processes smoother.
+- **High Performance for Read/Write Operations**: With the need to frequently access data like movie schedules and bookings, MongoDB’s optimized performance.
 
 ### 2. Docker:
    - **Consistency Across Environments**: **Docker** ensures that your application runs consistently.
