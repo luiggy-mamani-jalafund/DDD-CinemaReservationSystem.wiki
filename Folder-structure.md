@@ -1,7 +1,7 @@
 ## Frontend
 
 ```
-web-frontend\src
+web-frontend/src/
 └───app
     │   layout.js
     │   page.js
@@ -57,3 +57,17 @@ web-frontend\src
 
 ## Backend
 
+```
+WebApi/src/
+├───Api                      # Exposure of endpoints and controllers (presentation layer in backend)
+│     └── Controllers.cs
+│
+├───Application              # Application services (Business layer, DTOs, etc)
+│       └── Handlers.cs
+│
+├───Domain                   # Domain entities and business logic
+│      └── Entities.cs
+│
+└───Infraestructure          # Infrastructure layer (access to data and other external services)
+        └── Repositories.cs
+```
