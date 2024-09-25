@@ -37,6 +37,9 @@ web-frontend\src
         │
         ├───base             # Base styles (reset, fonts, etc.)
         │     └── _base.scss
+        │     └── fonts
+        │            └── GeistMonoVF.woff
+        │            └── GeistVF.woff
         │
         ├───layout           # Layout styles for different sections
         │     └──  _layout.scss
